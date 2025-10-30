@@ -1,0 +1,5 @@
+spacy==3.7.2
+streamlit==1.32.0
+
+# spaCy Language Model (not pip-installed but required)
+en-core-web-sm==3.7.1

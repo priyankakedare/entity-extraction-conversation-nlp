@@ -1,0 +1,8 @@
+I met Neha and Rahul today. They are collaborating on a React project. Rahul works at Microsoft and Neha is based in Chennai.
+
+I am currently learning Django and Flask for backend development.
+
+I'm Priya and I am working on a startup called ShopEase. I prefer TypeScript over JavaScript.
+
+My name is Ayesha. I work at Google. I live in Delhi.
+I am working on my startup FitTrack located in Hyderabad.
